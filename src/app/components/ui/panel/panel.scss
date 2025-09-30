@@ -1,0 +1,59 @@
+.Panel {
+  --panel-color-text: var(--mlt-sys-color-blanco-9);
+  --panel-color-background: var(--mlt-sys-color-principal-5);
+  --panel-color-border: var(--mlt-sys-color-principal-5);
+
+  --panel-font-family: var(--mlt-sys-font-default);
+  --panel-font-size: var(--mlt-sys-font-size-4);
+
+  --panel-border-width:var(--mlt-sys-width-1);
+  --panel-border-radius: var(--mlt-sys-border-radius-4);
+
+  --panel-padding: var(--mlt-sys-padding-3);
+
+}
+.Panel-heading {
+  background-color: var(--panel-color-background);
+
+  font-family: var(--panel-font-family);
+  font-size: var(--panel-font-size);
+  font-weight: normal;
+  color: var(--panel-color-text);
+
+  border-width: var(--panel-border-width);
+  border-color: var(--panel-color-border);
+  border-style: solid;
+  border-top-left-radius: var(--panel-border-radius);
+  border-top-right-radius: var(--panel-border-radius);
+
+  padding:var(--panel-padding);
+}
+
+.Panel-body {
+
+  border-width: var(--panel-border-width);
+  border-color: var(--panel-color-border);
+  border-style: solid;
+  border-bottom-left-radius: var(--panel-border-radius);
+  border-bottom-right-radius: var(--panel-border-radius);
+
+  padding:var(--panel-padding);
+}
+
+.Panel--normal {
+  --panel-color-text: var(--mlt-sys-color-blanco-9);
+  --panel-color-background: var(--mlt-sys-color-principal-5);
+  --panel-color-border: var(--mlt-sys-color-principal-5);
+}
+.Panel--alternativa {
+  --panel-color-text: var(--mlt-sys-color-blanco-9);
+  --panel-color-background: var(--mlt-sys-color-alternativo-5);
+  --panel-color-border: var(--mlt-sys-color-alternativo-5);
+}
+.Panel--peligrosa {
+  --panel-color-text: var(--mlt-sys-color-blanco-9);
+  --panel-color-background: var(--mlt-sys-color-rojo-5);
+  --panel-color-border: var(--mlt-sys-color-rojo-5);
+}
+
+

@@ -1,0 +1,40 @@
+<h1>Componente Botón</h1>
+
+<boton funcion="normal" (onClick)="alerta()"  >Aceptar</boton>&nbsp;
+<boton funcion="normal" importancia="secundaria" (onClick)="alerta()"  >Aceptar</boton>&nbsp;
+<boton funcion="normal" importancia="terciaria" (onClick)="alerta()"  >Aceptar</boton>
+<br>
+<br>
+<br>
+<boton funcion="alternativa" (onClick)="alerta()"  >Alerta</boton>&nbsp;
+<boton funcion="alternativa" importancia="secundaria" (onClick)="alerta()"  >Aceptar</boton>&nbsp;
+<boton funcion="alternativa" importancia="terciaria" (onClick)="alerta()"  >Aceptar</boton>
+<br>
+<br>
+<br>
+<boton funcion="peligrosa"  href="https://www.google.es" >Aceptar</boton>&nbsp;
+<boton funcion="peligrosa" importancia="secundaria" (onClick)="alerta()"  >Aceptar</boton>&nbsp;
+<boton funcion="peligrosa" importancia="terciaria" (onClick)="alerta()"  >Aceptar</boton>
+<br>
+<br>
+<br>
+<br>
+
+<panel funcion="normal" title="Panel Normal">
+  Contenido del panel
+</panel>
+<br>
+<br>
+<panel funcion="alternativa" title="Panel Alternativo">
+  Contenido del panel
+</panel>
+<br>
+<br>
+<panel funcion="peligrosa" title="Panel Peligroso">
+  Contenido del panel
+</panel>
+<br>
+<br>
+
+
+<router-outlet />
